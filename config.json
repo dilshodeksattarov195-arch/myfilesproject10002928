@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippingpalculate",
+        "uuid": 19275024,
+        "checksum": "fyubwp"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "production"
+    }
+}
